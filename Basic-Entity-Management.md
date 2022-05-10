@@ -1,0 +1,4 @@
+Vein uses a system similar to unity's object system, each WorldObject has a collection of behaviours that can do almost anything but are still constricted to the parent object. Creating a WorldObject is easy, for clean code just create a local WorldObject variable and initialize it with the constructor. Then once you have it constructed and have added it's behaviours, add it to the GameManager Instance's 'loadedentities' list.
+Before you add it, though, it is a good rule of thumb to make sure your WorldObject's position and rotation are set how you want.
+
+For the record, these will not remain hardcoded for very long, as I'm implementing a map system soon.
